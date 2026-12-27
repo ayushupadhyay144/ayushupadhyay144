@@ -67,6 +67,7 @@ I'm **Ayush Upadhyay**, a Full Stack Developer and BCA student from Lucknow, Ind
 
 ---
 
+
 ## 🚀 03 / FEATURED PROJECTS
 
 ### 🏠 StayPlex — Property Listing Platform
@@ -81,15 +82,25 @@ A full-stack property listing platform designed to simplify property discovery a
 
 **Tech Stack:** React.js · Node.js · Express.js · MongoDB
 
-[![Source Code](https://img.shields.io/badge/Source_Code-181717?style=for-the-badge&logo=github)](https://github.com/ayushupadhyay144/StayPlex-MERN)
+[![Live Demo](https://img.shields.io/badge/LIVE_DEMO-238636?style=for-the-badge&logo=render&logoColor=white)](https://stayplex-mern.onrender.com)
+[![Source Code](https://img.shields.io/badge/SOURCE_CODE-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ayushupadhyay144/StayPlex-MERN)
 
 ### 🌐 Personal Portfolio
 
-A responsive developer portfolio showcasing my technical skills, projects and professional journey.
+A responsive developer portfolio showcasing my technical skills, featured projects and professional journey.
 
-[![Source Code](https://img.shields.io/badge/Source_Code-181717?style=for-the-badge&logo=github)](https://github.com/ayushupadhyay144/ayush-portfolio)
+- Modern and responsive design
+- Technical skills showcase
+- Featured development projects
+- Professional developer introduction
+
+**Tech Stack:** HTML · CSS · JavaScript
+
+[![Live Demo](https://img.shields.io/badge/LIVE_DEMO-238636?style=for-the-badge&logo=vercel&logoColor=white)](https://techayushbuild.vercel.app)
+[![Source Code](https://img.shields.io/badge/SOURCE_CODE-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ayushupadhyay144/ayush-portfolio)
 
 ---
+
 
 ## 🎯 04 / CURRENT FOCUS
 
