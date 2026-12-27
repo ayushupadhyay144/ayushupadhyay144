@@ -123,6 +123,21 @@ A responsive developer portfolio showcasing my technical skills, projects and pr
 
 ---
 
+
+## 🐍 CONTRIBUTION SNAKE
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ayushupadhyay144/ayushupadhyay144/output/github-contribution-grid-snake-dark.svg"/>
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ayushupadhyay144/ayushupadhyay144/output/github-contribution-grid-snake.svg"/>
+    <img alt="GitHub Contribution Snake" src="https://raw.githubusercontent.com/ayushupadhyay144/ayushupadhyay144/output/github-contribution-grid-snake.svg"/>
+  </picture>
+</p>
+
+---
+
+
+
 ## 🤝 07 / LET'S CONNECT
 
 I'm interested in collaborating on full-stack applications, open-source projects and innovative software solutions.
