@@ -84,7 +84,6 @@ A full-stack property listing platform designed to simplify property discovery a
 
 
 [![Live Demo](./assets/live-demo.svg)](https://stayplex-mern.onrender.com/)
-
 [![Source Code](./assets/source-code.svg)](https://github.com/ayushupadhyay144/StayPlex-MERN)
 
 
