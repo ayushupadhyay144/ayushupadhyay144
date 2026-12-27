@@ -82,8 +82,16 @@ A full-stack property listing platform designed to simplify property discovery a
 
 **Tech Stack:** React.js · Node.js · Express.js · MongoDB
 
-[![Live Demo](https://img.shields.io/badge/LIVE_DEMO-238636?style=for-the-badge&logo=render&logoColor=white)](https://stayplex-mern.onrender.com)
-[![Source Code](https://img.shields.io/badge/SOURCE_CODE-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ayushupadhyay144/StayPlex-MERN)
+
+<p>
+  <a href="https://stayplex-mern.onrender.com/">
+    <img src="https://img.shields.io/badge/Live%20Demo-2EA44F?style=for-the-badge" alt="Live Demo"/>
+  </a>
+  <a href="https://github.com/ayushupadhyay144/StayPlex-MERN">
+    <img src="https://img.shields.io/badge/Source%20Code-181717?style=for-the-badge&logo=github&logoColor=white" alt="Source Code"/>
+  </a>
+</p>
+
 
 ### 🌐 Personal Portfolio
 
@@ -96,8 +104,16 @@ A responsive developer portfolio showcasing my technical skills, featured projec
 
 **Tech Stack:** HTML · CSS · JavaScript
 
-[![Live Demo](https://img.shields.io/badge/LIVE_DEMO-238636?style=for-the-badge&logo=vercel&logoColor=white)](https://techayushbuild.vercel.app)
-[![Source Code](https://img.shields.io/badge/SOURCE_CODE-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ayushupadhyay144/ayush-portfolio)
+
+<p>
+  <a href="https://techayushbuild.vercel.app">
+    <img src="https://img.shields.io/badge/Live%20Demo-2EA44F?style=for-the-badge" alt="Live Demo"/>
+  </a>
+  <a href="https://github.com/ayushupadhyay144/ayush-portfolio">
+    <img src="https://img.shields.io/badge/Source%20Code-181717?style=for-the-badge&logo=github&logoColor=white" alt="Source Code"/>
+  </a>
+</p>
+
 
 ---
 
